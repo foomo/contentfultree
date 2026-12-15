@@ -26,9 +26,9 @@
 		"deps:dedupe": "pnpm dedupe --check"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.6",
-		"@contentful/app-sdk": "5.0.1",
-		"@types/react": "19.3.0",
+		"@biomejs/biome": "2.6.10",
+		"@contentful/app-sdk": "5.2.0",
+		"@types/react": "19.3.3",
 		"typescript": "7.0.2"
 	},
 	"peerDependencies": {
